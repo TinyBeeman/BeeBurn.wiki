@@ -24,3 +24,5 @@ BeeBurn Consists of four basic windows:
 ** This window lets you manage what image is being projected.
 * The Projection window.
 ** Depending on your settings, this is a window that is projected to another monitor or into a window. If you project to a window, you can create a VMix input source from a display that shows the "BeeBurn Projection" window. That will always be the title.
+** The Stack Editor
+* The stack editor allows you to edit the "From" and "To" rectangles that the projection will use to move from one rectangle to another when displaying.
